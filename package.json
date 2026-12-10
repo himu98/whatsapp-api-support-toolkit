@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-api-support-toolkit",
+  "version": "1.0.0",
+  "description": "Diagnose WhatsApp Cloud API webhooks, failed messages and send requests the way a support engineer would.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "bin": { "wa-diagnose": "bin/diagnose.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "diagnose": "node bin/diagnose.mjs",
+    "receiver": "node scripts/webhook-receiver.mjs"
+  },
+  "license": "MIT"
+}

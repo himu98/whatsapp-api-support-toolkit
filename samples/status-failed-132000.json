@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "102290129340398",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550783881",
+              "phone_number_id": "106540352242922"
+            },
+            "statuses": [
+              {
+                "id": "wamid.HBgLMTU1NTEyMzQ1NjcVAgARGBI5QTNDQTVCM0Q0Q0Q2RTY3RTcA",
+                "status": "failed",
+                "timestamp": "1796472000",
+                "recipient_id": "4915112345678",
+                "errors": [
+                  {
+                    "code": 132000,
+                    "title": "Number of parameters does not match the expected number of params",
+                    "message": "Number of parameters does not match the expected number of params",
+                    "error_data": {
+                      "details": "body: number of localizable_params (1) does not match the expected number of params (2)"
+                    },
+                    "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

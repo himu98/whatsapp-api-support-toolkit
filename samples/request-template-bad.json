@@ -1,0 +1,22 @@
+{
+  "messaging_product": "whatsapp",
+  "to": "+49 151 1234 5678",
+  "type": "template",
+  "template": {
+    "name": "order_update",
+    "language": {
+      "code": "en_US"
+    },
+    "components": [
+      {
+        "type": "body",
+        "parameters": [
+          {
+            "type": "text",
+            "text": "4821"
+          }
+        ]
+      }
+    ]
+  }
+}
